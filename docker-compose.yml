@@ -1,0 +1,9 @@
+
+services:
+  alone:
+    build: .
+    container_name: alone-rubika
+    restart: unless-stopped
+
+    environment:
+      RUBIKA_TOKEN: "DCEHDB0PEUCMFBYQKMUHAJVGZMQUQPVTQHSWDSOTJXIBEFNEJGVCMYNKBSWDVAFF"
